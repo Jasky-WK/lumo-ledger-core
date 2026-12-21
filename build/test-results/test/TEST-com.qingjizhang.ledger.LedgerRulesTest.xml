@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.qingjizhang.ledger.LedgerRulesTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-21T11:58:13.400Z" hostname="DESKTOP-CCT2SHQ" time="0.015">
+  <properties/>
+  <testcase name="countsRules" classname="com.qingjizhang.ledger.LedgerRulesTest" time="0.005"/>
+  <testcase name="effectiveCents_transferUsesOriginalAmount" classname="com.qingjizhang.ledger.LedgerRulesTest" time="0.0"/>
+  <testcase name="effectiveCents_incomeExpense_appliesRefundDiscountFee" classname="com.qingjizhang.ledger.LedgerRulesTest" time="0.003"/>
+  <testcase name="hints" classname="com.qingjizhang.ledger.LedgerRulesTest" time="0.0"/>
+  <testcase name="effectiveCents_neverNegative" classname="com.qingjizhang.ledger.LedgerRulesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

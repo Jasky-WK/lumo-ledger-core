@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Jasky-WK",
+    "module": "lumo-ledger-core",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumo-ledger-core-1.0.0.jar",
+          "url": "lumo-ledger-core-1.0.0.jar",
+          "size": 7631,
+          "sha512": "d20d581dbe59bf107495d645d5e07ad540a221868322a5979ba2fc5829b88b01ab230162910ef4094b19e85b804c2035b4316de57aae8b89f9304cf35bde2ac8",
+          "sha256": "92b28f2ac8863f9b26a5c3c4bde8f3d4b9877048116c47d4e3b13b09667ccf95",
+          "sha1": "0b4124aa2c53699142de54e9803479ad57f462cd",
+          "md5": "90e1a794b804f787e100096db9f98f50"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumo-ledger-core-1.0.0.jar",
+          "url": "lumo-ledger-core-1.0.0.jar",
+          "size": 7631,
+          "sha512": "d20d581dbe59bf107495d645d5e07ad540a221868322a5979ba2fc5829b88b01ab230162910ef4094b19e85b804c2035b4316de57aae8b89f9304cf35bde2ac8",
+          "sha256": "92b28f2ac8863f9b26a5c3c4bde8f3d4b9877048116c47d4e3b13b09667ccf95",
+          "sha1": "0b4124aa2c53699142de54e9803479ad57f462cd",
+          "md5": "90e1a794b804f787e100096db9f98f50"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lumo-ledger-core-1.0.0-sources.jar",
+          "url": "lumo-ledger-core-1.0.0-sources.jar",
+          "size": 3775,
+          "sha512": "f2ac93bb24438351a973bca0cc1c7d8e9b03e20145a8e2db99e47fcec211fb565eb632a4cfff215e6a459fc996c3b080eadf47d178cfb2909c1aad186c96965b",
+          "sha256": "6d60508beda6b60ef01e2f94ae41703109e807ed50888f0186f30e8b9630b600",
+          "sha1": "0b5268d9b8f50c5936b6c27fb2e6c4582a894786",
+          "md5": "17f6bea88a108af3c04d3eef5b0f77c0"
+        }
+      ]
+    }
+  ]
+}
